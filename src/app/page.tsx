@@ -15,44 +15,24 @@ const alertFunction = () => {
 export default function HomePage() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center bg-linear-to-t from-black to-blue-500 bg-url[]">
-      {/* /* <div className="flex flex-wrap gap-4">
-      {
-        mockImages.map((image) => (
-          <div key ={image.id} className="w-48">
-            <img src={image.url} alt="image" />
-            <p className="
-            text-emerald-400
-            font-mono
-            text-xl
-            text-shadow-yellow-300
-            italic
-            font-light
-            stacked-fractions
-            slashed-zero
-            tracking-widest
-            ">{image.caption}</p>
-          </div>
-        ))
-      }
-        </div>  */}
+      <script src="script.js" defer></script>
         <div className="hero bg-base-200 min-h-screen">
-      <div className="hero-content flex-col lg:flex-row-reverse">
-        <div className="text-center lg:text-left">
-          <h1 className="text-5xl font-bold">Please Login</h1>
-          <p className="py-6">
-            If you do not remember any information, just get good
-          </p>
-        </div>
-        <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
-          <div className="card-body">
-            <fieldset className="fieldset">
-              <label className="label">Username</label>
-              <input type="password" className="input" placeholder="Username" />
-              <label className="label">Email</label>
-              <input type="password" className="input" placeholder="Email" />
-              <label className="label">Password</label>
-              <input type="password" className="input" placeholder="Password" />
-              
+          <div className="hero-content flex-col lg:flex-row-reverse">
+            <div className="text-center lg:text-left">
+              <h1 className="text-5xl font-bold">Please Login</h1>
+              <p className="py-6">
+                If you do not remember any information, just get good
+              </p>
+            </div>
+            <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+              <div className="card-body">
+                <fieldset className="fieldset">
+                  <label className="label">Username</label>
+                  <input type="password" className="input" placeholder="Username" />
+                  <label className="label">Email</label>
+                  <input type="password" className="input" placeholder="Email" />
+                  <label className="label">Password</label>
+                  <input type="password" className="input" placeholder="Password" />
 
 
 
@@ -82,7 +62,6 @@ export default function HomePage() {
                        {/* AAAAAAAAAAAAAAAAAA */
                         /*  Modal Window Here */
                         /* AAAAAAAAAAAAAAAAAA */}
-                      <button className="btn btn-neutral" onClick={()=> {document.getElementById('my_modal_1').showModal()}}>Login</button>
                         <dialog id="my_modal_1" className="modal">
                           <div className="modal-box">
                             {/* Modal content */}
@@ -102,6 +81,13 @@ export default function HomePage() {
                             </div>
                           </div>
                         </dialog>
+                      <button
+                        className="btn btn-neutral"
+                        onClick={() => {
+                          const modal = document.getElementById("my_modal_1") as HTMLDialogElement | null;
+                          modal?.showModal();
+                        }}
+                      >Login</button>
                     </ul>
                   </div>
                   </div>
