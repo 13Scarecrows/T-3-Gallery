@@ -36,66 +36,73 @@ export default function HomePage() {
 
 
 
-                {/* AAAAAAAAAAAAAAAAAA */
-                /* Drawer content here */
-                /* AAAAAAAAAAAAAAAAAA */}
+                {/* AAAAAAAAAAAAAAAAAAAAAAA */
+                /* LEFT Drawer content here */
+                /* AAAAAAAAAAAAAAAAAAAAAAAA */}
                 <div className="justify-center">
-                <input id="my-drawer-2" type="checkbox" className="drawer-toggle" />
-                  <div className="drawer-content">
-                    {/* Page content here */}
-                    <label htmlFor="my-drawer-2" className="btn btn-neutral drawer-button">Login</label>
-                  </div>
-                  <div className="drawer-side">
-                    <label htmlFor="my-drawer-2" aria-label="close sidebar" className="drawer-overlay"></label>
-                    <ul className="menu bg-base-200 min-h-full w-80 p-4">
-                      {/* Sidebar content here */}
-                      <label>Please Continue Logging In</label>
-                      <label className="label">Security Passcode</label>
-                      <input type="password" className="input" placeholder="Security Passcode" />
-                      <label className="label">Date the Account Was Made</label>
-                      <input type="password" className="input" placeholder="mm/dd/yyyy" />
-                      <label className="label">Verification Code</label>
-                      <input type="password" className="input" placeholder="Verification Code" />
-                      
+                  <input id="my-drawer-2" type="checkbox" className="drawer-toggle" />
+                    <div className="drawer-content">
+                      {/* Page content here */}
+                      <label htmlFor="my-drawer-2" className="btn btn-neutral drawer-button">Login</label>
+                    </div>
+                    <div className="drawer-side">
+                      <label htmlFor="my-drawer-2" aria-label="close sidebar" className="drawer-overlay"></label>
+                      <ul className="menu bg-base-200 min-h-full w-80 p-4">
+                        {/* Sidebar content here */}
+                        <label>Please Continue Logging In</label>
+                        <label className="label">Security Passcode</label>
+                        <input type="password" className="input" placeholder="Security Passcode" />
+                        <label className="label">Date the Account Was Made</label>
+                        <input type="password" className="input" placeholder="mm/dd/yyyy" />
+                        <label className="label">Verification Code</label>
+                        <input type="password" className="input" placeholder="Verification Code" />
+                        
 
 
-                       {/* AAAAAAAAAAAAAAAAAA */
-                        /*  Modal Window Here */
-                        /* AAAAAAAAAAAAAAAAAA */}
-                        <dialog id="my_modal_1" className="modal">
-                          <div className="modal-box">
-                            {/* Modal content */}
-                            <h4 className="font-bold text-lg">We Still Need More Login Info</h4>
-                            <label className="label">Current Account Age in Years</label>
-                            <input type="password" className="input" placeholder="Years Old" />
-                            <label className="label">Date the Account Was Last Used</label>
-                            <input type="password" className="input" placeholder="mm/dd/yyyy" />
-                            <label className="label">Another Verification Code</label>
-                            <input type="password" className="input" placeholder="Verification Code" />
-
-                            <div className="modal-action">
-                              <form method="dialog">
-                                {/* if there is a button in form, it will close the modal */}
-                                <button className="btn btn-neutral">Login</button>
-                              </form>
+                         {/* AAAAAAAAAAAAAAAAAA */
+                          /*  Modal Window Here */
+                          /* AAAAAAAAAAAAAAAAAA */}
+                          <dialog id="my_modal_1" className="modal">
+                            <div className="modal-box">
+                              {/* Modal content */}
+                              <h4 className="font-bold text-lg">We Still Need More Login Info</h4>
+                              <label className="label">Current Account Age in Years</label>
+                              <input type="password" className="input" placeholder="Years Old" />
+                              <label className="label">Date the Account Was Last Used</label>
+                              <input type="password" className="input" placeholder="mm/dd/yyyy" />
+                              <label className="label">Another Verification Code</label>
+                              <input type="password" className="input" placeholder="Verification Code" />
+                              <div className="modal-action">
+                                <form method="dialog">
+                                  {/* if there is a button in form, it will close the modal */}
+                                  <button className="btn btn-neutral">Login</button>
+                                </form>
+                              </div>
                             </div>
-                          </div>
-                        </dialog>
-                      <button
-                        className="btn btn-neutral"
-                        onClick={() => {
-                          const modal = document.getElementById("my_modal_1") as HTMLDialogElement | null;
-                          modal?.showModal();
-                        }}
-                      >Login</button>
-                    </ul>
+                          </dialog>
+                        <button
+                          className="btn btn-neutral"
+                          onClick={() => {
+                            const modal = document.getElementById("my_modal_1") as HTMLDialogElement | null;
+                            modal?.showModal();
+                          }}
+                        >Login</button> 
+                        {/* Modal Window End */}
+
+
+                      {/* Left Drawer End */}
+                      </ul>
+                    </div>
                   </div>
-                  </div>
+
+                              
+              {/* Hero End */}
             </fieldset>
           </div>
         </div>
       </div>
     </div>
+
   </main>
   );
 }
