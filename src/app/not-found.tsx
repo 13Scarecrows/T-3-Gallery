@@ -20,7 +20,6 @@ export default function NotFound(){
                     <label className="label">The Reason You Opened an Account</label>
                     <input type="password" className="input" placeholder="Reason" />
                     <label className="label">A 5 Page Apology Letter to the Dev</label>
-                    <input type="password" className="input" placeholder="It Must Be Not AI Generated" />
                     <Link href="/" className="btn btn-ghost">Go to Login Page</Link>
 
 

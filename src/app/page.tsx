@@ -16,6 +16,7 @@ export default function HomePage() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center bg-linear-to-t from-black to-blue-500 bg-url[]">
       <script src="script.js" defer></script>
+
         <div className="hero bg-base-200 min-h-screen">
           <div className="hero-content flex-col lg:flex-row-reverse">
             <div className="text-center lg:text-left">
@@ -72,6 +73,12 @@ export default function HomePage() {
                               <input type="password" className="input" placeholder="mm/dd/yyyy" />
                               <label className="label">Another Verification Code</label>
                               <input type="password" className="input" placeholder="Verification Code" />
+                              <label className="label">Please Input a 5 Page Essay for ME</label>
+                              <fieldset className="fieldset">
+                              <input type="file" className="file-input" />
+                              <label className="label">Max size 200MB</label>
+                              </fieldset>
+
                               <div className="modal-action">
                                 <form method="dialog">
                                   {/* if there is a button in form, it will close the modal */}
