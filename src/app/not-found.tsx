@@ -16,10 +16,9 @@ export default function NotFound(){
                     {/* Sidebar content here */}
                     <label>Please Login to the Login Page</label>
                     <label className="label">Reason You Left the Actual Login Page</label>
-                    <input type="password" className="input" placeholder="Reason" />
-                    <label className="label">The Reason You Opened an Account</label>
-                    <input type="password" className="input" placeholder="Reason" />
+                    <input type="username" className="input" placeholder="Reason" />
                     <label className="label">A 5 Page Apology Letter to the Dev</label>
+                    <input type="username" className="input" placeholder="Apology Letter" />
                     <Link href="/" className="btn btn-ghost">Go to Login Page</Link>
 
 

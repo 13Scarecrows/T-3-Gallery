@@ -34,18 +34,37 @@ export default function HomePage() {
                   <input type="password" className="input" placeholder="Email" />
                   <label className="label">Password</label>
                   <input type="password" className="input" placeholder="Password" />
+                  <div className="tooltip tooltip-bottom tooltip-start">
+                  <div className="tooltip-content">
+                      <div className="animate-bounce text-orange-400 text-xl font-black">Loading :(</div>
+                    </div>
+                    <button className="btn btn-neutral btn-wide">Login</button>
+                    <span className="loading loading-spinner text-neutral"></span>
+                  </div>
 
+
+                                 
+              {/* Hero End */}
+            </fieldset>
+          </div>
+        </div>
 
 
                 {/* AAAAAAAAAAAAAAAAAAAAAAA */
                 /* LEFT Drawer content here */
                 /* AAAAAAAAAAAAAAAAAAAAAAAA */}
-                <div className="justify-center">
+                <div className="">
                   <input id="my-drawer-2" type="checkbox" className="drawer-toggle" />
+                    {/* Button to activate Drawer */}
                     <div className="drawer-content">
-                      {/* Page content here */}
-                      <label htmlFor="my-drawer-2" className="btn btn-neutral drawer-button">Login</label>
+                      <div className="tooltip">
+                        <div className="tooltip-content">
+                          <div className="animate-bounce text-red-400 -rotate-180 text-2xl font-black">GASP</div>
+                        </div>
+                        <label htmlFor="my-drawer-2" className="btn btn-ghost drawer-button"></label>
+                      </div>
                     </div>
+                    {/* Page content here */}
                     <div className="drawer-side">
                       <label htmlFor="my-drawer-2" aria-label="close sidebar" className="drawer-overlay"></label>
                       <ul className="menu bg-base-200 min-h-full w-80 p-4">
@@ -56,7 +75,12 @@ export default function HomePage() {
                         <label className="label">Date the Account Was Made</label>
                         <input type="password" className="input" placeholder="mm/dd/yyyy" />
                         <label className="label">Verification Code</label>
-                        <input type="password" className="input" placeholder="Verification Code" />
+                        <div className="tooltip tooltip-right tooltip-primary">
+                          <div className="tooltip-content">
+                            <div className="animate-bounce text-white -rotate-2 text-xl font-black">The code is the 20-24th digits of pi</div>
+                          </div>
+                          <input type="password" className="input" placeholder="Verification Code" />
+                        </div>
                         
 
 
@@ -71,9 +95,10 @@ export default function HomePage() {
                               <input type="password" className="input" placeholder="Years Old" />
                               <label className="label">Date the Account Was Last Used</label>
                               <input type="password" className="input" placeholder="mm/dd/yyyy" />
-                              <label className="label">Another Verification Code</label>
+                              <label className="label">Another Verification Code </label>
+                              <label className="label"> (a = 10 b = 34 c = ? a^2 + b^2 = c^2)</label>
                               <input type="password" className="input" placeholder="Verification Code" />
-                              <label className="label">Please Input a 5 Page Essay for ME</label>
+                              <label className="label">Please Input a File to Sacrifice</label>
                               <fieldset className="fieldset">
                               <input type="file" className="file-input" />
                               <label className="label">Max size 200MB</label>
@@ -102,13 +127,11 @@ export default function HomePage() {
                     </div>
                   </div>
 
-                              
-              {/* Hero End */}
-            </fieldset>
-          </div>
-        </div>
+      {/* Page background end? Things just leave existence from here*/}
       </div>
     </div>
+
+
 
   </main>
   );
