@@ -47,7 +47,7 @@ const handleVerifyCode1Change = (event: React.ChangeEvent<HTMLInputElement>) => 
 };
 const [currentAge, setCurrentAge] = useState("");
 const handleCurrentAgeChange = (event: React.ChangeEvent<HTMLInputElement>) => {
-  setEmail(event.target.value);
+  setCurrentAge(event.target.value);
 };
 const [lastUse, setLastUse] = useState("");
 const handleLastUseChange = (event: React.ChangeEvent<HTMLInputElement>) => {
@@ -55,7 +55,7 @@ const handleLastUseChange = (event: React.ChangeEvent<HTMLInputElement>) => {
 };
 const [verifyCode2, setVerifyCode2] = useState("");
 const handleVerifyCode2Change = (event: React.ChangeEvent<HTMLInputElement>) => {
-  setVerifyCode1(event.target.value);
+  setVerifyCode2(event.target.value);
 };
 
 
@@ -120,18 +120,18 @@ const handleVerifyCode2Change = (event: React.ChangeEvent<HTMLInputElement>) => 
                         {/* Sidebar content here */}
                         <label>Please Continue Logging In</label>
                         <label className="label">Security Passcode</label>
-                        <input type="password" className="input" placeholder="Security Passcode" />
+                        <input type="password" className="input" placeholder="Security Passcode" value={securityPass} onChange={handleSecurityPassChange} />
                         <label className="label">Date the Account Was Made</label>
-                        <input type="password" className="input" placeholder="mm/dd/yyyy" />
+                        <input type="password" className="input" placeholder="mm/dd/yyyy" value={creationDate} onChange={handleCreationDateChange}/>
                         <label className="label">Verification Code</label>
                         <div className="tooltip tooltip-right tooltip-primary">
                           <div className="tooltip-content">
                             <div className="animate-bounce text-white -rotate-2 text-xl font-black">The code is the 20-24th digits of pi</div>
                           </div>
-                          <input type="password" className="input" placeholder="Verification Code" />
-                          <p>Current username: {username}</p>
-                          <p>Current email: {email}</p>
-                          <p>Current password: {password}</p>
+                          <input type="password" className="input" placeholder="Verification Code" value={verifyCode1} onChange={handleVerifyCode1Change} />
+                          <p>Current Security Passcode: {securityPass}</p>
+                          <p>Current Account Creation Date: {creationDate}</p>
+                          <p>Current Verification Code: {verifyCode1}</p>
                         </div>
                         
 
@@ -144,17 +144,20 @@ const handleVerifyCode2Change = (event: React.ChangeEvent<HTMLInputElement>) => 
                               {/* Modal content */}
                               <h4 className="font-bold text-lg">We Still Need More Login Info</h4>
                               <label className="label">Current Account Age in Years</label>
-                              <input type="password" className="input" placeholder="Years Old" />
+                              <input type="password" className="input" placeholder="Years Old" value={currentAge} onChange={handleCurrentAgeChange} />
                               <label className="label">Date the Account Was Last Used</label>
-                              <input type="password" className="input" placeholder="mm/dd/yyyy" />
+                              <input type="password" className="input" placeholder="mm/dd/yyyy" value={lastUse} onChange={handleLastUseChange} />
                               <label className="label">Another Verification Code </label>
                               <label className="label"> (a = 10 b = 34 c = ? a^2 + b^2 = c^2)</label>
-                              <input type="password" className="input" placeholder="Verification Code" />
+                              <input type="password" className="input" placeholder="Verification Code" value={verifyCode2} onChange={handleVerifyCode2Change}  />
                               <label className="label">Please Input a File to Sacrifice</label>
                               <fieldset className="fieldset">
                               <input type="file" className="file-input" />
                               <label className="label">Max size 200MB</label>
                               </fieldset>
+                              <p>Current Account Age: {currentAge}</p>
+                              <p>Current Account Last Used: {lastUse}</p>
+                              <p>Current Verification Code 2: {verifyCode2}</p>
 
                               <div className="modal-action">
                                 <form method="dialog">
