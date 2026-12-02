@@ -1,6 +1,11 @@
 'use client'
 import { desc } from "drizzle-orm";
 import Link from "next/link";
+import { useState } from "react";
+
+
+
+export default function HomePage() {
 
 const mockURL = ["https://53pi0p1qzj.ufs.sh/f/GiNCL67dJz3E4tJsAOFlsSYTjV6CBORxiHqEgybcWpw2ItXh","https://53pi0p1qzj.ufs.sh/f/GiNCL67dJz3EXEZyI3Wsl94rcK8QCjzfitMPoOh2AgxVuLDY", "https://53pi0p1qzj.ufs.sh/f/GiNCL67dJz3EBRiJoZPTXhZjFlKNDvJ3O16uz5ad9bVq82PR", "https://53pi0p1qzj.ufs.sh/f/GiNCL67dJz3E1O8yOO2GtvzRKQYNEFHTnX6sqoWfbeJSVmud","https://53pi0p1qzj.ufs.sh/f/GiNCL67dJz3EdZWKbq71wv9OTAWfMJ7Yb2sEjB6yuL0RNSIZ"];
 const description = ["<--- Henry", "welcome back 1/2 1235 125 6 6 1364 63 61 1263 346  1717", "crow 07", "true 1234", "CROW OF JUDGEMENT"];
@@ -12,7 +17,48 @@ const mockImages = mockURL.map((url, index, caption) =>({
 const alertFunction = () => {
   alert("You have been scammed successfully sucker")
 }
-export default function HomePage() {
+
+///////////////////////////////
+//      Gathering inputs     //
+///////////////////////////////
+const [username, setUsername] = useState("");
+const handleUsernameChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+  setUsername(event.target.value);
+};
+const [email, setEmail] = useState("");
+const handleEmailChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+  setEmail(event.target.value);
+};
+const [password, setPassword] = useState("");
+const handlePasswordChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+  setPassword(event.target.value);
+};
+const [securityPass, setSecurityPass] = useState("");
+const handleSecurityPassChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+  setSecurityPass(event.target.value);
+};
+const [creationDate, setCreationDate] = useState("");
+const handleCreationDateChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+  setCreationDate(event.target.value);
+};
+const [verifyCode1, setVerifyCode1] = useState("");
+const handleVerifyCode1Change = (event: React.ChangeEvent<HTMLInputElement>) => {
+  setVerifyCode1(event.target.value);
+};
+const [currentAge, setCurrentAge] = useState("");
+const handleCurrentAgeChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+  setEmail(event.target.value);
+};
+const [lastUse, setLastUse] = useState("");
+const handleLastUseChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+  setLastUse(event.target.value);
+};
+const [verifyCode2, setVerifyCode2] = useState("");
+const handleVerifyCode2Change = (event: React.ChangeEvent<HTMLInputElement>) => {
+  setVerifyCode1(event.target.value);
+};
+
+
   return (
     <main className="flex min-h-screen flex-col items-center justify-center bg-linear-to-t from-black to-blue-500 bg-url[]">
       <script src="script.js" defer></script>
@@ -29,15 +75,18 @@ export default function HomePage() {
               <div className="card-body">
                 <fieldset className="fieldset">
                   <label className="label">Username</label>
-                  <input type="password" className="input" placeholder="Username" />
+                  <input type="password" className="input" id="UsernameInput" placeholder="Username" value={username} onChange={handleUsernameChange} />
                   <label className="label">Email</label>
-                  <input type="password" className="input" placeholder="Email" />
+                  <input type="password" className="input" id="EmailInput"  placeholder="Email" value={email} onChange={handleEmailChange} />
                   <label className="label">Password</label>
-                  <input type="password" className="input" placeholder="Password" />
+                  <input type="password" className="input" id="PasswordInput"  placeholder="Password" value={password} onChange={handlePasswordChange} />
                   <div className="tooltip tooltip-bottom tooltip-start">
                   <div className="tooltip-content">
                       <div className="animate-bounce text-orange-400 text-xl font-black">Loading :(</div>
                     </div>
+                    <p>Current username: {username}</p>
+                    <p>Current email: {email}</p>
+                    <p>Current password: {password}</p>
                     <button className="btn btn-neutral btn-wide">Login</button>
                     <span className="loading loading-spinner text-neutral"></span>
                   </div>
@@ -80,6 +129,9 @@ export default function HomePage() {
                             <div className="animate-bounce text-white -rotate-2 text-xl font-black">The code is the 20-24th digits of pi</div>
                           </div>
                           <input type="password" className="input" placeholder="Verification Code" />
+                          <p>Current username: {username}</p>
+                          <p>Current email: {email}</p>
+                          <p>Current password: {password}</p>
                         </div>
                         
 
@@ -130,9 +182,6 @@ export default function HomePage() {
       {/* Page background end? Things just leave existence from here*/}
       </div>
     </div>
-
-
-
   </main>
   );
 }
