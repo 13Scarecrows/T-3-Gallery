@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { useState } from "react";
 
 
-export default function CheckoutButton( security: String, creation: String, verify: String) {
+export default function ModalButtonCheck( security: string, creation: string, verify: string) {
 
   const [currentAge, setCurrentAge] = useState("");
   const handleCurrentAgeChange = (event: React.ChangeEvent<HTMLInputElement>) => {

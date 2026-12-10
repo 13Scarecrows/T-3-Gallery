@@ -3,7 +3,7 @@ import { useState } from "react";
 import modalButtonCheck from 'src/app/modalButtonCheck'
 
 
-export default function leftDrawerCheck( username: String, email: String, passcode: String) {
+export default function LeftDrawerCheck( username: string, email: string, passcode: string) {
 
     const [securityPass, setSecurityPass] = useState("");
     const handleSecurityPassChange = (event: React.ChangeEvent<HTMLInputElement>) => {
